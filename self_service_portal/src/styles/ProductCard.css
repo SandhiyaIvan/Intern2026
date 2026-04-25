@@ -1,0 +1,99 @@
+/* ============================
+   Card Container
+============================ */
+.product-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+
+  padding: 18px 20px;
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.04),
+    0 1px 4px rgba(0, 0, 0, 0.03);
+
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-2px);
+  border-color: #2563eb;
+  box-shadow:
+    0 10px 22px rgba(37, 99, 235, 0.15),
+    0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* ============================
+   Card Body (Left)
+============================ */
+.product-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.product-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+.product-meta p {
+  font-size: 13px;
+  color: #4b5563;
+  margin: 0;
+}
+
+.product-meta strong {
+  color: #1f2937;
+}
+
+/* ============================
+   Actions (Right)
+============================ */
+.product-card-actions {
+  display: flex;
+  align-items: center;
+  margin-left: 16px;
+}
+
+/* ============================
+   Delete Button
+============================ */
+.delete-btn {
+  background-color: #fff5f5;
+  color: #dc2626;
+
+  border: 1px solid #fca5a5;
+  border-radius: 8px;
+
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.1s ease;
+}
+
+.delete-btn:hover {
+  background-color: #fee2e2;
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.2);
+}
+
+.delete-btn:active {
+  transform: translateY(1px);
+}

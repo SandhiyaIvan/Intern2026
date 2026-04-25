@@ -1,0 +1,81 @@
+/* =========================
+   Sidebar Container
+========================= */
+.sidebar {
+  width: 260px;
+  padding: 24px 20px;
+  margin-top: 1px;
+  background: linear-gradient(
+    180deg,
+    #ffffff,
+    #f8fbff
+  );
+
+  border-right: 1px solid rgba(99, 102, 241, 0.12);
+  box-shadow: 2px 0 12px rgba(99, 102, 241, 0.06);
+
+  overflow: hidden;
+}
+
+/* =========================
+   Sidebar Section Title
+========================= */
+.sidebar h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 14px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+/* =========================
+   Tabs / Navigation
+========================= */
+.tab-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tab {
+  margin-bottom: 6px;
+}
+
+/* Tab link */
+.tab a {
+  display: flex;
+  align-items: center;
+
+  padding: 10px 14px;
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+
+  color: #374151;
+
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+/* Hover */
+.tab:hover a {
+  background-color: rgba(99, 102, 241, 0.08);
+}
+
+/* Active tab */
+.tab.active a {
+  background: linear-gradient(
+    135deg,
+    #e0e7ff,
+    #eef2ff
+  );
+  color: #4f46e5;
+  font-weight: 600;
+
+  box-shadow: inset 4px 0 0 #6366f1;
+}

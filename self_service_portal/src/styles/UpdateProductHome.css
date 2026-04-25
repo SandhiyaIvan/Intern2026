@@ -1,0 +1,120 @@
+/* =========================
+   Page Title
+========================= */
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 24px;
+  letter-spacing: -0.2px;
+}
+
+/* =========================
+   Search Input
+========================= */
+.search-input {
+  width: 320px;
+  padding: 10px 14px;
+
+  font-size: 14px;
+  color: #111827;
+
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+
+  margin-bottom: 24px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.search-input::placeholder {
+  color: #9ca3af;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* =========================
+   Product Grid
+========================= */
+.product-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* =========================
+   Product Card (Enhancement)
+   (Works with your existing ProductCard JSX)
+========================= */
+.product-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+
+  padding: 18px 18px 16px;
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.04),
+    0 1px 4px rgba(0, 0, 0, 0.03);
+
+  cursor: pointer;
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    border-color 0.15s ease;
+}
+
+/* Hover effect */
+.product-card:hover {
+  transform: translateY(-2px);
+  border-color: #2563eb;
+  box-shadow:
+    0 10px 22px rgba(37, 99, 235, 0.15),
+    0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* =========================
+   Card Content
+========================= */
+.product-card h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.product-card p {
+  font-size: 13px;
+  color: #4b5563;
+  margin: 4px 0;
+}
+
+.product-card strong {
+  color: #1f2937;
+}
+
+/* =========================
+   Empty State (Optional)
+========================= */
+.product-card-grid:empty::after {
+  content: "No products found";
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* =========================
+   Responsive tweak
+========================= */
+@media (max-width: 768px) {
+  .search-input {
+    width: 100%;
+  }
+}

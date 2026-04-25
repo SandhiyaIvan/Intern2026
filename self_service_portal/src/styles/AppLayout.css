@@ -1,0 +1,182 @@
+/* =========================
+   Page Layout (UNCHANGED LOGIC)
+========================= */
+.product-spec-page {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+
+  /* ✅ Light pastel background */
+  background: linear-gradient(135deg,
+      #f6f9ff 0%,
+      #edf2ff 45%,
+      #eef0ff 100%);
+}
+
+.product-spec-content {
+  position: relative;
+  /* ✅ AI panel anchors here */
+  width: 100%;
+  height: 100%;
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  padding: 1px 1px;
+}
+
+/* =========================
+   Main Content (LOGIC PRESERVED)
+========================= */
+.product-spec-main {
+  flex: 1;
+  /* ✅ TAKE ALL AVAILABLE SPACE */
+  width: 100%;
+  /* ✅ FULL WIDTH */
+  max-width: none;
+  /* ✅ NO CONSTRAINT */
+
+  /* 🎨 Visual polish only */
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+
+  border-radius: 0px;
+  /* ✅ less bubbly */
+  padding: 16px 30px;
+  /* ✅ compact, enterprise feel */
+
+
+  box-shadow:
+    0 8px 20px rgba(99, 102, 241, 0.12),
+    0 3px 8px rgba(0, 0, 0, 0.05);
+
+
+  transition: margin-right 0.3s ease;
+  overflow-y: auto;
+}
+
+/* ✅ Shrink ONLY when AI panel is open */
+.product-spec-page.ai-open .product-spec-main {
+  margin-right: 400px;
+}
+
+/* =========================
+   Vertical Actions (unchanged)
+========================= */
+.actions-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 320px;
+}
+
+/* =========================
+   AI Panel (Visual upgrade only)
+========================= */
+.ai-panel {
+  width: 400px;
+  flex-shrink: 0;
+
+  position: absolute;
+  top: 1px;
+  right: 0;
+  bottom: 1px;
+
+  
+
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+
+  border-left: 1px solid rgba(99, 102, 241, 0.18);
+  border-radius: 0px 0 0 0px;
+
+  box-shadow:
+    -10px 0 20px rgba(99, 102, 241, 0.18),
+    -0px 0 0px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+  flex-direction: column;
+}
+
+.ai-panel-header {
+  padding: 14px 18px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #111827;
+
+  border-bottom: 1px solid rgba(99, 102, 241, 0.15);
+}
+
+.ai-panel-body {
+  padding: 18px;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+/* =========================
+   AI Button (polished)
+========================= */
+.ai-toggle-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+
+  background: linear-gradient(135deg,
+      #8b5cf6,
+      #6366f1);
+  color: white;
+
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+
+  box-shadow:
+    0 12px 28px rgba(99, 102, 241, 0.45),
+    0 4px 10px rgba(0, 0, 0, 0.15);
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.ai-toggle-btn:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 18px 36px rgba(99, 102, 241, 0.55),
+    0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================
+   Scrollbar polish
+========================= */
+/* Default scrollbar */
+.product-spec-main::-webkit-scrollbar {
+  width: 15px;
+}
+
+/* Track */
+.product-spec-main::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Thumb (normal state) */
+.product-spec-main::-webkit-scrollbar-thumb {
+  background-color: rgba(60, 59, 59, 0.45); /* ✅ black shade */
+  border-radius: 6px;
+
+  /* Creates spacing so hover can "expand" */
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+/* Thumb (hover state – appears thicker) */
+.product-spec-main::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(81, 81, 81, 0.8); /* ✅ darker on hover */
+  border: 1px solid transparent;        /* ✅ makes it look thicker */
+}

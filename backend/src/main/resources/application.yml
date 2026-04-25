@@ -1,0 +1,32 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: product-catalog-backend
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/product_catalog?useSSL=false&serverTimezone=UTC
+    username: root
+    password: 1922
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: none        # IMPORTANT: tables already exist
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  web:
+    error:
+      include-message: always
+      include-binding-errors: always
+      include-stacktrace: always
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE

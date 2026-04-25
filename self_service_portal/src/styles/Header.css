@@ -1,0 +1,55 @@
+/* =========================
+   Header
+========================= */
+.header {
+  height: 64px;
+  padding: 0 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: linear-gradient(
+    135deg,
+    #f8fbff,
+    #f1f5ff
+  );
+  backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid rgba(99, 102, 241, 0.18);
+
+  box-shadow: 0 2px 12px rgba(99, 102, 241, 0.08);
+}
+
+/* App title / logo */
+.header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: #111827;
+  letter-spacing: -0.2px;
+}
+
+/* Right-side actions */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+/* Header links */
+.header-actions a,
+.header-actions span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #000000;
+  text-decoration: none;
+  cursor: pointer;
+
+  transition: color 0.15s ease;
+}
+
+.header-actions a:hover,
+.header-actions span:hover {
+  color: #000000;
+}
